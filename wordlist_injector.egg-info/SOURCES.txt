@@ -1,0 +1,9 @@
+README.md
+setup.py
+wordlist_injector/__init__.py
+wordlist_injector/main.py
+wordlist_injector.egg-info/PKG-INFO
+wordlist_injector.egg-info/SOURCES.txt
+wordlist_injector.egg-info/dependency_links.txt
+wordlist_injector.egg-info/entry_points.txt
+wordlist_injector.egg-info/top_level.txt

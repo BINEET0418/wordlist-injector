@@ -1,0 +1,2 @@
+[console_scripts]
+wordlist-injector = wordlist_injector.main:main
