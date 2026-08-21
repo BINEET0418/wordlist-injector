@@ -25,7 +25,7 @@ Designed for penetration testing, security auditing, and password spraying prepa
 
 ```bash
 # Clone the repository
-git clone [https://github.com/YOUR_USERNAME/wordlist-injector.git](https://github.com/YOUR_USERNAME/wordlist-injector.git)
+git clone https://github.com/BINEET0418/wordlist-injector.git
 
 # Navigate to the project directory
 cd wordlist-injector
